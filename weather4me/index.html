@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de privacidad de Weather4me | LegioCode Studio</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #222;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1.2rem;
+            background-color: #f9fafb;
+        }
+        main {
+            background: #fff;
+            padding: clamp(1rem, 4vw, 2rem);
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            font-size: 1.8rem;
+            margin-top: 0;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 0.5rem;
+        }
+        h2 {
+            font-size: 1.25rem;
+            margin-top: 1.8rem;
+        }
+        p, li { color: #444; }
+        li + li { margin-top: 0.5rem; }
+        a { color: #075985; overflow-wrap: anywhere; }
+        .meta { font-size: 0.9rem; color: #555; margin-bottom: 1.5rem; }
+        footer { margin-top: 2rem; font-size: 0.85rem; color: #555; text-align: center; }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>Política de privacidad de Weather4me</h1>
+        <p class="meta">
+            <strong>Aplicación Android:</strong> Weather4me (com.legiostudiocode.weather4me)<br>
+            <strong>Desarrollador:</strong> LegioCode Studio<br>
+            <strong>Última actualización:</strong> 30 de noviembre de 2026
+        </p>
+
+        <p>Weather4me ofrece previsiones meteorológicas, mapas, radar y avisos. No necesitas crear una cuenta ni proporcionar tu nombre, correo electrónico o teléfono para usar la aplicación. Algunas funciones consultan servicios externos y, según la consulta, les envían coordenadas o texto de búsqueda.</p>
+
+        <h2>1. Ubicación y búsquedas</h2>
+        <p>Si concedes el permiso de ubicación, la aplicación puede usar la ubicación aproximada o precisa que facilite Android para mostrar información meteorológica de tu zona e identificar el lugar. También puedes buscar una localidad o elegir un punto del mapa sin dar acceso a la ubicación del dispositivo. En ambos casos, se pueden enviar las coordenadas del lugar consultado a los servicios que devuelven el pronóstico o identifican el lugar.</p>
+        <p>Al escribir una búsqueda de localidades, el texto puede enviarse a Photon para generar sugerencias. Evita introducir información personal en el buscador que no sea necesaria para encontrar el lugar.</p>
+
+        <h2>2. Notificaciones y widget de Android</h2>
+        <p>Si activas las alertas meteorológicas y concedes los permisos necesarios, Weather4me puede intentar obtener la ubicación y consultar el tiempo y los avisos también cuando la aplicación no esté abierta. Las comprobaciones dependen de los permisos y las restricciones de Android. Las notificaciones se generan en el dispositivo; esta función no utiliza un servicio de notificaciones push.</p>
+        <p>Si añades el widget del tiempo a la pantalla de inicio, este puede usar la ubicación que Android le facilite para actualizar el pronóstico e identificar la localidad.</p>
+
+        <h2>3. Servicios externos</h2>
+        <p>Según las funciones que utilices, Weather4me realiza solicitudes a los siguientes servicios:</p>
+        <ul>
+            <li><a href="https://open-meteo.com/">Open-Meteo</a> recibe las coordenadas consultadas para proporcionar previsiones, datos históricos, previsiones marinas o información sobre calidad del aire, según la consulta.</li>
+            <li><a href="https://photon.komoot.io/">Photon (komoot)</a> recibe el texto de búsqueda y, en algunas comprobaciones de avisos, las coordenadas para identificar el país. <a href="https://nominatim.org/">Nominatim (OpenStreetMap)</a> recibe las coordenadas para identificar un municipio o localidad.</li>
+            <li><a href="https://www.aemet.es/">AEMET</a> y <a href="https://www.meteoalarm.org/">Meteoalarm</a> proporcionan avisos meteorológicos por fecha, zona o país. La aplicación puede usar tu ubicación para determinar qué avisos te corresponden.</li>
+            <li><a href="https://www.openstreetmap.org/">OpenStreetMap</a>, <a href="https://www.dwd.de/">DWD</a>, <a href="https://www.librewxr.net/">LibreWXR</a> y <a href="https://www.rainviewer.com/">RainViewer</a> proporcionan mapas y capas de temperatura, radar o satélite. Las solicitudes de mapas y capas pueden indicar la zona que estás visualizando.</li>
+            <li>La interfaz carga tipografías de <a href="https://fonts.google.com/">Google Fonts</a>. La solicitud de tipografías no incluye las coordenadas del dispositivo ni el texto del buscador.</li>
+        </ul>
+        <p>Al atender estas solicitudes, los proveedores pueden recibir la dirección IP de origen y otros datos técnicos de la conexión. Consulta sus avisos de privacidad para conocer cómo tratan y conservan esos datos. La distribución mediante Google Play se rige también por la <a href="https://policies.google.com/privacy?hl=es">política de privacidad de Google</a>.</p>
+
+        <h2>4. Datos guardados en el dispositivo</h2>
+        <p>La aplicación guarda en el dispositivo los lugares favoritos (nombre y coordenadas), las preferencias y, para las alertas, datos como la última zona conocida y el registro que evita repetir notificaciones. También puede guardar registros de diagnóstico locales. Estos datos no se sincronizan con una cuenta de Weather4me. Android puede incluir datos de la aplicación en las copias de seguridad del dispositivo, según su configuración.</p>
+        <p>Puedes quitar lugares de la lista de favoritos. Para eliminar el almacenamiento local de la aplicación, borra sus datos en los ajustes de Android o desinstálala. Borrar esos datos no elimina los registros que ya hayan recibido los servicios externos ni las copias de seguridad gestionadas por Android.</p>
+
+        <h2>5. Tus opciones y derechos</h2>
+        <p>Puedes desactivar las alertas en los ajustes de Weather4me, quitar el widget de la pantalla de inicio y cambiar o revocar los permisos de ubicación y notificaciones en los ajustes de Android. Si revocas el permiso de ubicación, puedes seguir consultando localidades manualmente.</p>
+        <p>Si nos escribes, recibiremos tu dirección de correo y la información que incluyas en el mensaje para atender tu consulta. Puedes usar el correo de contacto para solicitar acceso, rectificación o supresión, o ejercer otros derechos que te reconozca la normativa aplicable.</p>
+
+        <h2>6. Cambios y contacto</h2>
+        <p>Publicaremos los cambios en esta página y actualizaremos la fecha indicada arriba. Para consultas de privacidad, escribe a <a href="mailto:legiocodestudio@gmail.com">legiocodestudio@gmail.com</a>.</p>
+    </main>
+    <footer>LegioCode Studio</footer>
+</body>
+</html>
